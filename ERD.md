@@ -10,7 +10,7 @@
 ![study](https://user-images.githubusercontent.com/97827368/205203357-89d16c50-5608-4c32-82a5-d53de384e5b5.JPG)
 
 
-**[4] 멘토링 게시판 **
+**[4] 멘토링 게시판**
 ![mentoring](https://user-images.githubusercontent.com/97827368/205203362-dd7d8531-7677-49cb-9ba8-24c50993b577.JPG)
 
 
