@@ -1,4 +1,4 @@
-**Git Convention**
+**📌Git Convention**
 
 ### 사용법
 - feat : 새로운 기능 추가
