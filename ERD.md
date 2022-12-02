@@ -7,7 +7,7 @@
 
 
 **[3] 스터디 게시판**
-![study](https://user-images.githubusercontent.com/97827368/205203357-89d16c50-5608-4c32-82a5-d53de384e5b5.JPG)
+![study2](https://user-images.githubusercontent.com/97827368/205223589-e11c52c1-2b49-435e-b180-346a7ecc871e.JPG)
 
 
 **[4] 멘토링 게시판**
